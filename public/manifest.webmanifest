@@ -1,0 +1,3 @@
+{ "name": "Творческий анти-бюджет — KARTU", "short_name": "KARTU", "start_url": "/", "display": "standalone",
+  "background_color": "#f6efe6", "theme_color": "#c4623d", "lang": "ru",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }

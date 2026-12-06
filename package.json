@@ -1,0 +1,15 @@
+{
+  "name": "kartu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Творческий анти-бюджет — MONÉRA / KARTU",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "db:start": "scripts/dev-db.sh start",
+    "db:migrate": "node scripts/migrate.js",
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  },
+  "optionalDependencies": { "pg": "^8.13.0", "sharp": "^0.33.0" }
+}
